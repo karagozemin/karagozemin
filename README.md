@@ -6,7 +6,7 @@ I build software products end to end: turning a problem into a working applicati
 
 Based in İzmir, Türkiye · Open to relocation
 
-[LinkedIn](https://www.linkedin.com/in/emin-karagozz) · [X](https://x.com/kaptan_web3) · [Selected projects below](#selected-engineering-work)
+[WebSite](https://eminkaragoz.xyz) · [X](https://x.com/kaptan_web3) · [LinkedIn](https://www.linkedin.com/in/emin-karagozz) 
 
 ## 🏆 Achievements
 
