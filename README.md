@@ -19,6 +19,7 @@ Based in İzmir, Türkiye · Open to relocation
 - **Winner — Massa Network: Build a DeFi App That Runs Itself** — [LYNORA](https://github.com/karagozemin/LYNORA)
 - **Winner — SoSoValue: Build Your One-Person On-Chain Finance Business** — [Upside](https://github.com/karagozemin/Upside)
 - **Standout Winner — Arc & Canteen Lepton Agents Hackathon** — [Assay](https://github.com/karagozemin/Assay)
+- **Most Popular (Community Vote) — ElevenLabs Hack #10: Speech Engine** — [SilentSOS](https://github.com/karagozemin/SilentSOS)
 - **Finalist — ETHGlobal Unite 2025** — [OverSync](https://github.com/karagozemin/OverSync)
 - **Finalist — OKX Dev Day Singapore 2026** — [Meridian](https://github.com/karagozemin/Meridian)
 
