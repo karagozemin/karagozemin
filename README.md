@@ -10,17 +10,17 @@ Based in İzmir, Türkiye · Open to relocation
 
 ## 🏆 Achievements
 
-**Hackathons & competitions**
+**Hackathons & Competitions**
 
-- **1st Place — Build on Stellar, Istanbul Blockchain Week 2026 (Privacy Track)** — [Sub Rosa](https://github.com/karagozemin/Sub-Rosa)
+- **1st Place — Build on Stellar, Istanbul Blockchain Week 2026 & 3× Stellar Instawards Winner** — [Sub Rosa](https://github.com/karagozemin/Sub-Rosa)
 - **1st Place — Stellar Builder Summit São Paulo 2026 (Enterprise, Compliance & RWA)** — [QuietBook](https://github.com/karagozemin/QuietBook)
 - **Winner — 0G Buildathon** — [0Gents](https://github.com/karagozemin/0Gents-Marketplace), an AI-powered NFT marketplace
-- **1st Place — x402 Hackathon** — Optimon, an AI-powered vault
+- **Winner — Polygon Buildathon: From Launch to Fundraising** — [Syntra](https://github.com/karagozemin/syntra)
+- **Winner — Massa Network: Build a DeFi App That Runs Itself** — [LYNORA](https://github.com/karagozemin/LYNORA)
+- **Winner — SoSoValue: Build Your One-Person On-Chain Finance Business** — [Upside](https://github.com/karagozemin/Upside)
 - **Standout Winner — Arc & Canteen Lepton Agents Hackathon** — [Assay](https://github.com/karagozemin/Assay)
 - **Finalist — ETHGlobal Unite 2025** — [OverSync](https://github.com/karagozemin/OverSync)
 - **Finalist — OKX Dev Day Singapore 2026** — [Meridian](https://github.com/karagozemin/Meridian)
-
-**Other recognition**
 
 - Completed **three Stellar InstaAwards development rounds** for Sub Rosa, continuing the product beyond its initial hackathon prototype.
 - Selected for international builder programs and events, including **Arbitrum Founder House London** and **Solana Breakpoint London 2026**. Received ecosystem travel support for events in **São Paulo, Lisbon and Singapore**.
