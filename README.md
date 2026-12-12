@@ -6,9 +6,13 @@ I build software products end to end: turning a problem into a working applicati
 
 Based in İzmir, Türkiye · Open to relocation
 
-[WebSite](https://eminkaragoz.xyz) · [X](https://x.com/kaptan_web3) · [LinkedIn](https://www.linkedin.com/in/emin-karagozz) 
+[Website](https://eminkaragoz.xyz) · [X](https://x.com/kaptan_web3) · [LinkedIn](https://www.linkedin.com/in/emin-karagozz)
 
 ## 🏆 Achievements
+
+**Grants & Funding**
+
+- **Stellar Community Fund #46 Winner — $39,000 (Open Track)** — [Sub Rosa](https://github.com/karagozemin/Sub-Rosa)
 
 **Hackathons & Competitions**
 
@@ -30,6 +34,20 @@ Based in İzmir, Türkiye · Open to relocation
 
 ## 🛠️ Selected engineering work
 
+### [Sub Rosa](https://github.com/karagozemin/Sub-Rosa) — Open-source workflow and SDK platform
+**TypeScript · Rust · SDKs · Encryption · Automated testing · CI**
+
+Founded and independently engineered an open-source platform for confidential submissions and verifiable multi-party workflows. As the founder and sole core maintainer, I built the contract and lifecycle logic, four published TypeScript packages, integration adapters, automated operations, a hosted application, and verification tools.
+
+- **Stellar Community Fund #46 Winner — $39,000 in funding (Open Track).**
+- **3× Stellar InstaAwards Winner** and **1st Place at Istanbul Blockchain Week 2026**.
+- **2,871 recorded npm downloads** across four packages through November 8, 2026 (downloads, not unique users).
+- **702 passing JavaScript/TypeScript and Rust tests**, recorded during project verification.
+- External development work accepted or listed by **Pollar, Cosmos Pay, Proofwork and OFFER HUB**; additional independent reuse by StelHacks.
+- Documented **three completed testnet auctions** and one capped mainnet proof; these are technical execution evidence, not commercial transaction volume.
+
+[Live app](https://www.sub-rosa.online/) · [SDK](https://www.npmjs.com/package/@sub-rosa/sdk) · [Implementation and evidence](https://github.com/karagozemin/Sub-Rosa)
+
 ### [Assay](https://github.com/karagozemin/Assay) — Agent workflows and decision systems
 **Python · LangGraph · FastAPI · TypeScript · Node.js · SQLite · Next.js**
 
@@ -43,18 +61,6 @@ Built an autonomous research workflow that evaluates information sources, decide
 Built a command-line tool for generating, editing, previewing and deploying applications. Implemented reusable agent-runtime components—`AgentLoop`, `ToolRegistry`, and `MemoryLayer`—with retry/skip/abort behavior and support for OpenAI-compatible inference endpoints.
 
 [Published CLI on npm](https://www.npmjs.com/package/@kaptan_web3/og-cli) · [Source](https://github.com/karagozemin/0G-Forge)
-
-### [Sub Rosa](https://github.com/karagozemin/Sub-Rosa) — Open-source workflow and SDK platform
-**TypeScript · Rust · SDKs · Encryption · Automated testing · CI**
-
-Founded and independently engineered a platform for confidential submissions and verifiable multi-party workflows. Built the contract and lifecycle logic, four published TypeScript packages, integration adapters, automated operations, a hosted application, and verification tools.
-
-- **2,871 recorded npm downloads** across four packages through November 8, 2026 (downloads, not unique users).
-- **702 passing JavaScript/TypeScript and Rust tests**, recorded during project verification.
-- External development work accepted or listed by **Pollar, Cosmos Pay, Proofwork and OFFER HUB**; additional independent reuse by StelHacks.
-- Documented **three completed testnet auctions** and one capped mainnet proof; these are technical execution evidence, not commercial transaction volume.
-
-[Live app](https://www.sub-rosa.online/) · [SDK](https://www.npmjs.com/package/@sub-rosa/sdk) · [Implementation and evidence](https://github.com/karagozemin/Sub-Rosa)
 
 ### [OverSync](https://github.com/karagozemin/OverSync) — Event-driven backend and transaction orchestration
 **TypeScript · Node.js · Express · SQLite · PostgreSQL · Docker**
@@ -79,6 +85,7 @@ Implemented a marketplace and machine-facing gateway for discovering and invokin
 
 ## 💼 Experience and open source
 
+- **Sub Rosa — Founder / Sole Core Maintainer.** Founded and independently maintain open-source infrastructure for confidential coordination, cryptographic commitments, asset escrow, deterministic settlement, and developer integrations. Selected for funding through Stellar Community Fund #46. [Repository](https://github.com/karagozemin/Sub-Rosa)
 - **OverBlock — Co-founder / Full-Stack Software Engineer (2023–present).** Product engineering across web applications, APIs and early-stage products. [Example: QEDI](https://github.com/karagozemin/QEDI), a React/TypeScript application with Node.js APIs, authentication and privacy controls.
 - **GOAT Network — Developer Advocate (2026).** Developer-facing work around APIs, agent payments and integrations.
 - **Gno.land ecosystem — Developer advocacy and tooling contributions.** Tested builder onboarding end to end, documented issues and supplied reproducible examples. [Onboarding report](https://github.com/karagozemin/gno-kaptan)
