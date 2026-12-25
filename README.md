@@ -1,113 +1,83 @@
-# 👋 Emin Karagöz
+# Emin Karagöz
 
-**Software Engineer | Full-Stack · Backend · Applied AI**
+**Software engineer · Founder of [Sub Rosa](https://github.com/karagozemin/Sub-Rosa)**
 
-I build software products end to end: turning a problem into a working application, designing the data model and APIs, implementing the frontend, and shipping the system. My work spans LLM applications, developer tools, workflow automation, and financial infrastructure.
+I build payment systems, developer tools and AI applications in TypeScript, Rust and Python. I started Sub Rosa at a hackathon in Istanbul. Today I maintain it as an open-source project backed by [**$54,000 in grants and awards**](https://www.risein.com/blog/trkiye-secures-110000-in-scf-46-sub-rosa-and-metrik) from the Stellar ecosystem.
 
-Based in İzmir, Türkiye · Open to relocation
+İzmir, Türkiye · Open to relocation · [Website](https://eminkaragoz.xyz) · [LinkedIn](https://www.linkedin.com/in/emin-karagozz) · [X](https://x.com/kaptan_web3)
 
-[Website](https://eminkaragoz.xyz) · [X](https://x.com/kaptan_web3) · [LinkedIn](https://www.linkedin.com/in/emin-karagozz)
+## [Sub Rosa](https://github.com/karagozemin/Sub-Rosa) · Sealed bidding on Stellar
 
-## 🏆 Achievements
+Encrypting a bid still leaves a clue. If bidders deposit exactly what they bid, anyone watching the ledger can see the amount. In Sub Rosa, every bidder in an auction deposits the same amount. The bids stay encrypted until the deadline.
 
-**Grants & Funding**
+I wrote the Rust contracts that settle the auction and refund bidders in a single transaction. I also built the TypeScript SDK, the web app and a service that safely retries individual steps if an auction stalls.
 
-- **Stellar Community Fund #46 Winner — $39,000 (Open Track)** — [Sub Rosa](https://github.com/karagozemin/Sub-Rosa)
+- **Funding** — $39,000 from [Stellar Community Fund #46](https://communityfund.stellar.org/project/sub-rosa-wk2) and three $5,000 Stellar InstaAwards.
+- **Open source** — [Proofwork](https://github.com/CemAyyildiz/Proofwork/pull/1) and [OFFER HUB](https://github.com/OFFER-HUB/OFFER-HUB-Frontend/pull/479) merged my integrations for independent reviews and private proposals.
+- **SDK and deployments** — Four npm packages with 2,871 downloads through 8 November 2026. I completed three testnet auctions and a small-value settlement on Stellar mainnet.
 
-**Hackathons & Competitions**
+<details>
+<summary>More Sub Rosa integrations and testing</summary>
 
-- **1st Place — Build on Stellar, Istanbul Blockchain Week 2026 & 3× Stellar InstaAwards Winner** — [Sub Rosa](https://github.com/karagozemin/Sub-Rosa)
-- **1st Place — Stellar Builder Summit São Paulo 2026 (Enterprise, Compliance & RWA)** — [QuietBook](https://github.com/karagozemin/QuietBook)
-- **Winner — 0G Buildathon** — [0Gents](https://github.com/karagozemin/0Gents-Marketplace)
-- **Winner — Polygon Buildathon: From Launch to Fundraising** — [Syntra](https://github.com/karagozemin/syntra)
-- **Winner — Massa Network: Build a DeFi App That Runs Itself** — [LYNORA](https://github.com/karagozemin/LYNORA)
-- **Winner — SoSoValue: Build Your One-Person On-Chain Finance Business** — [Upside](https://github.com/karagozemin/Upside)
-- **Standout Winner — Arc & Canteen Lepton Agents Hackathon** — [Assay](https://github.com/karagozemin/Assay)
-- **Most Popular (Community Vote) — ElevenLabs Hack #10: Speech Engine** — [SilentSOS](https://github.com/karagozemin/SilentSOS)
-- **Finalist — ETHGlobal Unite 2025** — [OverSync](https://github.com/karagozemin/OverSync)
-- **Finalist — OKX Dev Day Singapore 2026** — [Meridian](https://github.com/karagozemin/Meridian)
+I maintain a [Pollar wallet adapter](https://docs.pollar.xyz/docs/guides/community-integrations#sub-rosa-adapter) and built a [Cosmos Pay community plugin](https://github.com/CosmosPay/CosmosPay-Community-Server/tree/main/plugins/sub-rosa) for private quotes. StelHacks also uses Sub Rosa for blind judging.
 
-**International Programs & Recognition**
+I verified 702 passing tests across the JavaScript, TypeScript and Rust codebases.
 
-- Selected for **Arbitrum Founder House London** and **Solana Breakpoint London 2026**.
-- Received ecosystem travel support for events in **São Paulo, Lisbon and Singapore**.
+</details>
 
-## 🛠️ Selected engineering work
+[Try the app](https://www.sub-rosa.online/) · [Install the SDK](https://www.npmjs.com/package/@sub-rosa/sdk) · [Explore the code](https://github.com/karagozemin/Sub-Rosa)
 
-### [Sub Rosa](https://github.com/karagozemin/Sub-Rosa) — Open-source workflow and SDK platform
-**TypeScript · Rust · SDKs · Encryption · Automated testing · CI**
+## Selected projects
 
-Founded and independently engineered an open-source platform for confidential submissions and verifiable multi-party workflows. As the founder and sole core maintainer, I built the contract and lifecycle logic, four published TypeScript packages, integration adapters, automated operations, a hosted application, and verification tools.
-
-- **Stellar Community Fund #46 Winner — $39,000 in funding (Open Track).**
-- **3× Stellar InstaAwards Winner** and **1st Place at Istanbul Blockchain Week 2026**.
-- **2,871 recorded npm downloads** across four packages through November 8, 2026 (downloads, not unique users).
-- **702 passing JavaScript/TypeScript and Rust tests**, recorded during project verification.
-- External development work accepted or listed by **Pollar, Cosmos Pay, Proofwork and OFFER HUB**; additional independent reuse by StelHacks.
-- Documented **three completed testnet auctions** and one capped mainnet proof; these are technical execution evidence, not commercial transaction volume.
-
-[Live app](https://www.sub-rosa.online/) · [SDK](https://www.npmjs.com/package/@sub-rosa/sdk) · [Implementation and evidence](https://github.com/karagozemin/Sub-Rosa)
-
-### [Assay](https://github.com/karagozemin/Assay) — Agent workflows and decision systems
-**Python · LangGraph · FastAPI · TypeScript · Node.js · SQLite · Next.js**
-
-Built an autonomous research workflow that evaluates information sources, decides whether to buy, skip, or reuse cached results, and records the decision. The system combines a Python/LangGraph agent, a FastAPI service streaming run events over SSE, a TypeScript backend with authorization and persistent decision ledgers, and a web interface for following each run.
-
-[Live app](https://www.assay-web.site/app) · [Source & technical details](https://github.com/karagozemin/Assay)
-
-### [0G Forge](https://github.com/karagozemin/0G-Forge) — Developer CLI and LLM agent runtime
-**TypeScript · Node.js · LLM APIs · CLI · npm**
-
-Built a command-line tool for generating, editing, previewing and deploying applications. Implemented reusable agent-runtime components—`AgentLoop`, `ToolRegistry`, and `MemoryLayer`—with retry/skip/abort behavior and support for OpenAI-compatible inference endpoints.
-
-[Published CLI on npm](https://www.npmjs.com/package/@kaptan_web3/og-cli) · [Source](https://github.com/karagozemin/0G-Forge)
-
-### [OverSync](https://github.com/karagozemin/OverSync) — Event-driven backend and transaction orchestration
-**TypeScript · Node.js · Express · SQLite · PostgreSQL · Docker**
-
-Developed an event-driven coordinator with REST APIs, order state-machine guards, event listeners, persistence and health endpoints. Implemented SQLite storage and a PostgreSQL adapter, and designed failure and refund paths for operations that cross multiple systems.
-
-[Live testnet app](https://oversync.vercel.app/) · [Coordinator](https://github.com/karagozemin/OverSync/tree/master/coordinator) · [Database code](https://github.com/karagozemin/OverSync/blob/master/coordinator/src/persistence/db.ts)
-
-### [FIRST100](https://github.com/karagozemin/FIRST100) — Full-stack product and authenticated gateway
-**TypeScript · React · Node.js · Rust · API gateway · CI**
-
-Developed a multi-role product covering service publishers, purchasers, rights holders and auditors, alongside an authenticated service gateway, reusable SDK and end-to-end tests. The testnet evidence documents **two finalized service orders**, delivery confirmations, and a refund path; it is not presented as paying-customer traction.
-
-[Live testnet app](https://first100-liard.vercel.app/) · [Source](https://github.com/karagozemin/FIRST100) · [Verified testnet evidence](https://github.com/karagozemin/FIRST100/blob/main/evidence/README.md)
-
-### [Agent Commerce Hub](https://github.com/karagozemin/Agent-Commerce-Hub) — Service marketplace and API platform
-**Next.js · TypeScript · PostgreSQL · REST · MCP · Payment verification**
-
-Implemented a marketplace and machine-facing gateway for discovering and invoking paid services, including seller authentication, service registries, PostgreSQL persistence, request validation and payment-proof verification. Separates mock-mode activity from verified payment flows.
-
-[Source & architecture](https://github.com/karagozemin/Agent-Commerce-Hub)
-
-## 💼 Experience and open source
-
-- **Sub Rosa — Founder / Sole Core Maintainer.** Founded and independently maintain open-source infrastructure for confidential coordination, cryptographic commitments, asset escrow, deterministic settlement, and developer integrations. Selected for funding through Stellar Community Fund #46. [Repository](https://github.com/karagozemin/Sub-Rosa)
-- **OverBlock — Co-founder / Full-Stack Software Engineer (2023–present).** Product engineering across web applications, APIs and early-stage products. [Example: QEDI](https://github.com/karagozemin/QEDI), a React/TypeScript application with Node.js APIs, authentication and privacy controls.
-- **GOAT Network — Developer Advocate (2026).** Developer-facing work around APIs, agent payments and integrations.
-- **Gno.land ecosystem — Developer advocacy and tooling contributions.** Tested builder onboarding end to end, documented issues and supplied reproducible examples. [Onboarding report](https://github.com/karagozemin/gno-kaptan)
-- **Drips Network — Open-source maintainer.** Maintained developer-facing open-source work and technical documentation.
-
-## Skills
-
-| Area | Tools and technologies |
+| Project | What I built |
 | --- | --- |
-| **Languages** | TypeScript, JavaScript, Python, Rust, Solidity, SQL |
-| **Frontend** | React, Next.js, Tailwind CSS, dashboard interfaces |
-| **Backend & APIs** | Node.js, Express, FastAPI, REST, Server-Sent Events, MCP |
-| **Databases** | SQLite, PostgreSQL (schema design and adapter implementation) |
-| **Applied AI** | LangGraph, LLM API integration, tool execution, multi-step agent workflows, validation |
-| **Delivery & tooling** | Docker, GitHub Actions, automated tests, npm publishing, TypeScript SDKs, Vercel, Render |
+| [Assay](https://github.com/karagozemin/Assay) | A Python research agent that [recalculates the value of each source](https://github.com/karagozemin/Assay/blob/main/agent/assay/engine.py) after every purchase so it can skip overlapping information. [Demo](https://www.assay-web.site/app) |
+| [OverSync](https://github.com/karagozemin/OverSync) | A [Node.js coordinator](https://github.com/karagozemin/OverSync/tree/master/coordinator) that tracks swaps between Ethereum and Stellar and handles refunds when a swap times out. [Testnet](https://oversync.vercel.app/) |
+| [Agent Commerce Hub](https://github.com/karagozemin/Agent-Commerce-Hub) | A REST and MCP gateway that releases an AI service’s result only after [verifying payment](https://github.com/karagozemin/Agent-Commerce-Hub/blob/main/ARCHITECTURE.md) for that request. |
+| [0G Forge](https://github.com/karagozemin/0G-Forge) | A [TypeScript CLI](https://www.npmjs.com/package/@kaptan_web3/og-cli) for building, previewing and deploying apps. Developers can retry, skip or stop a failed agent step. |
+| [SilentSOS](https://github.com/karagozemin/SilentSOS) | A voice AI prototype that uses ElevenAgents to relay a caller’s whispered answers to a simulated emergency dispatcher. |
+| [FIRST100](https://github.com/karagozemin/FIRST100) | An authenticated API gateway that tracks who earns revenue from each service order. [Testnet app](https://first100-liard.vercel.app/) · [Delivery and refund records](https://github.com/karagozemin/FIRST100/blob/main/evidence/README.md) |
 
-## Education
+## Experience
 
-**Atatürk University** — Computer Programming (distance learning, in progress)
+- **OverBlock** · Co-founder & Full-Stack Engineer, 2023–present. I co-built [QEDI](https://github.com/karagozemin/QEDI), a profile and link manager with user-controlled privacy settings.
+- **GOAT Network** · Developer Advocate, 2026. I built Agent Commerce Hub and helped developers integrate pay-per-call APIs.
+- **Gno.land** · I tested the developer experience from installation to a signed transaction and published [reproducible examples](https://github.com/karagozemin/gno-kaptan).
+- **Drips Network** · I maintained open-source projects and wrote documentation for developers.
 
----
+<details>
+<summary><strong>Hackathons and international programmes</strong></summary>
 
-Many more projects exist, but this page highlights work that best demonstrates product engineering, backend systems, developer tooling and applied AI. [Browse the full earlier project catalog](./README_ARCHIVE_2026-11-25.md).
+| Event | Result | Project |
+| --- | --- | --- |
+| Build on Stellar · Istanbul Blockchain Week 2026 | 1st place, Privacy | [Sub Rosa](https://github.com/karagozemin/Sub-Rosa) |
+| Stellar Builder Summit · São Paulo 2026 | 1st place, Enterprise, Compliance & RWA | [QuietBook](https://github.com/karagozemin/QuietBook) |
+| 0G Buildathon | Winner | [0Gents](https://github.com/karagozemin/0Gents-Marketplace) |
+| Polygon Buildathon · From Launch to Fundraising | Winner | [Syntra](https://github.com/karagozemin/Syntra) |
+| Massa Network · Build a DeFi App That Runs Itself | Winner | [LYNORA](https://github.com/karagozemin/LYNORA) |
+| SoSoValue · Build Your One-Person On-Chain Finance Business | Winner | [Upside](https://github.com/karagozemin/Upside) |
+| Arc & Canteen Lepton Agents Hackathon | Standout Winner | [Assay](https://github.com/karagozemin/Assay) |
+| ElevenLabs Hack #10 · Speech Engine | Most Popular, community vote | [SilentSOS](https://github.com/karagozemin/SilentSOS) |
+| ETHGlobal Unite 2025 | Finalist | [OverSync](https://github.com/karagozemin/OverSync) |
+| OKX Dev Day Singapore 2026 | Finalist | [Meridian](https://github.com/karagozemin/Meridian) |
 
-*Usage numbers on this page are scoped to the source and period stated; npm downloads are not unique users, and demos or testnet activity are not counted as production customers.*
+I was selected for Arbitrum Founder House London and Solana Breakpoint London 2026, and received travel support for events in São Paulo, Lisbon and Singapore.
+
+</details>
+
+<details>
+<summary><strong>Technical skills and education</strong></summary>
+
+| Area | Tools |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, Rust, Solidity, SQL |
+| Web | React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express, FastAPI, PostgreSQL, SQLite, REST, SSE |
+| AI | LangGraph, MCP, LLM APIs, tool calling |
+| Developer tools | Docker, GitHub Actions, automated testing, npm, TypeScript SDKs, Vercel, Render |
+
+**Atatürk University** · Associate degree in Computer Programming, in progress (distance learning)
+
+</details>
+
+[Browse earlier projects](https://github.com/karagozemin/karagozemin/blob/main/README_ARCHIVE_2026-11-25.md)
